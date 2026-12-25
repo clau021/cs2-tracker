@@ -1,23 +1,138 @@
 {
+  "_lastDigestDate": "2026-12-24",
+  "AK-47 | Redline (Field-Tested)": {
+    "lastAlert": "2026-12-23T03:12:19.9296054+00:00",
+    "lastPrice": 13256.0
+  },
+  "AWP | PAW (Field-Tested)": {
+    "lastPrice": 897.0,
+    "lastAlert": "2026-12-12T03:38:36.6202544+00:00"
+  },
+  "Glock-18 | Water Elemental (Field-Tested)": {
+    "lastAlert": "2026-11-10T11:30:44.9168832+00:00",
+    "lastPrice": 9698.0
+  },
+  "SELL::USP-S | Guardian (Field-Tested)": {
+    "lastPrice": 1686.0,
+    "lastAlert": "2026-09-24T00:03:06.2321977+00:00"
+  },
+  "_lastGoodPass": "2026-12-25T03:17:13.2589808+00:00",
   "Desert Eagle | Kumicho Dragon (Field-Tested)": {
     "lastAlert": "2026-12-22T06:21:21.8856599+00:00",
     "lastPrice": 8046.0
+  },
+  "P250 | Asiimov (Field-Tested)": {
+    "lastPrice": 5909.0,
+    "lastAlert": "2026-12-24T16:33:33.5140465+00:00"
+  },
+  "M4A1-S | Decimator (Field-Tested)": {
+    "lastPrice": 5671.0,
+    "lastAlert": "2026-12-15T08:18:23.1889064+00:00"
+  },
+  "M4A4 | Desolate Space (Field-Tested)": {
+    "lastPrice": 6151.0,
+    "lastAlert": "2026-12-22T11:15:17.862491+00:00"
+  },
+  "AK-47 | Frontside Misty (Field-Tested)": {
+    "lastAlert": "2026-12-25T03:13:41.3112482+00:00",
+    "lastPrice": 7815.0
+  },
+  "_updateOffset": 934632098,
+  "M4A1-S | Nightmare (Field-Tested)": {
+    "lastPrice": 4287.0,
+    "lastAlert": "2026-12-24T05:25:21.219777+00:00"
+  },
+  "AWP | Atheris (Field-Tested)": {
+    "lastPrice": 1942.0,
+    "lastAlert": "2026-12-24T17:56:44.2454544+00:00"
+  },
+  "M4A1-S | Basilisk (Field-Tested)": {
+    "lastAlert": "2026-12-20T10:29:02.6884488+00:00",
+    "lastPrice": 3502.0
+  },
+  "M4A4 | Evil Daimyo (Field-Tested)": {
+    "lastAlert": "2026-12-24T01:13:49.6858669+00:00",
+    "lastPrice": 1381.0
+  },
+  "USP-S | Guardian (Field-Tested)": {
+    "lastAlert": "2026-12-21T16:31:20.1527566+00:00",
+    "lastPrice": 1176.0
+  },
+  "AWP | Worm God (Field-Tested)": {
+    "lastAlert": "2026-12-18T07:29:08.252289+00:00",
+    "lastPrice": 1002.0
+  },
+  "AK-47 | Slate (Field-Tested)": {
+    "lastAlert": "2026-11-21T01:27:57.14375+00:00",
+    "lastPrice": 1987.0
+  },
+  "Desert Eagle | Mecha Industries (Field-Tested)": {
+    "lastPrice": 2400.0,
+    "lastAlert": "2026-11-25T03:22:24.8176599+00:00"
+  },
+  "AWP | Mortis (Field-Tested)": {
+    "lastPrice": 1574.0,
+    "lastAlert": "2026-12-09T08:10:42.4456108+00:00"
   },
   "AWP | Duality (Field-Tested)": {
     "lastAlert": "2026-12-02T05:58:28.7275043+00:00",
     "lastPrice": 1300.0
   },
-  "AK-47 | Frontside Misty (Field-Tested)": {
-    "lastPrice": 6671.0,
-    "lastAlert": "2026-12-20T01:34:42.5870644+00:00"
+  "AWP | Phobos (Field-Tested)": {
+    "lastAlert": "2026-12-23T03:14:17.9771576+00:00",
+    "lastPrice": 981.0
+  },
+  "AWP | Fever Dream (Field-Tested)": {
+    "lastPrice": 5779.0,
+    "lastAlert": "2026-12-16T11:18:49.1979641+00:00"
+  },
+  "M4A4 | Griffin (Field-Tested)": {
+    "lastPrice": 1285.0,
+    "lastAlert": "2026-12-21T01:43:03.3319853+00:00"
+  },
+  "AK-47 | Emerald Pinstripe (Field-Tested)": {
+    "lastAlert": "2026-12-25T00:59:05.6216676+00:00",
+    "lastPrice": 936.0
+  },
+  "USP-S | Cortex (Field-Tested)": {
+    "lastAlert": "2026-12-22T06:58:26.4591625+00:00",
+    "lastPrice": 1843.0
+  },
+  "USP-S | Cyrex (Field-Tested)": {
+    "lastPrice": 1342.0,
+    "lastAlert": "2026-12-09T02:23:48.873788+00:00"
+  },
+  "AK-47 | Point Disarray (Field-Tested)": {
+    "lastAlert": "2026-12-23T06:33:44.3669954+00:00",
+    "lastPrice": 5566.0
   },
   "Tec-9 | Fuel Injector (Field-Tested)": {
     "lastAlert": "2026-11-09T23:31:03.9094486+00:00",
     "lastPrice": 5670.0
   },
-  "M4A4 | Evil Daimyo (Field-Tested)": {
-    "lastAlert": "2026-12-24T01:13:49.6858669+00:00",
-    "lastPrice": 1381.0
+  "Glock-18 | Vogue (Field-Tested)": {
+    "lastPrice": 1738.0,
+    "lastAlert": "2026-12-14T07:21:25.2459198+00:00"
+  },
+  "SG 553 | Cyrex (Field-Tested)": {
+    "lastPrice": 1885.0,
+    "lastAlert": "2026-12-21T05:26:33.6189748+00:00"
+  },
+  "AK-47 | Phantom Disruptor (Field-Tested)": {
+    "lastAlert": "2026-10-14T04:26:10.7861991+00:00",
+    "lastPrice": 3019.0
+  },
+  "AK-47 | Elite Build (Field-Tested)": {
+    "lastPrice": 422.0,
+    "lastAlert": "2026-12-12T21:31:54.797533+00:00"
+  },
+  "Five-SeveN | Monkey Business (Field-Tested)": {
+    "lastAlert": "2026-12-23T17:35:52.2052501+00:00",
+    "lastPrice": 5782.0
+  },
+  "AK-47 | Blue Laminate (Field-Tested)": {
+    "lastPrice": 6622.0,
+    "lastAlert": "2026-12-23T05:18:31.7982312+00:00"
   },
   "_signalTimes": [
     "2026-12-22T06:21:21.8884135+00:00",
@@ -35,121 +150,7 @@
     "2026-12-24T05:25:21.2223896+00:00",
     "2026-12-24T16:33:33.5167452+00:00",
     "2026-12-24T17:56:44.2480646+00:00",
-    "2026-12-25T00:59:05.6242331+00:00"
-  ],
-  "SG 553 | Cyrex (Field-Tested)": {
-    "lastPrice": 1885.0,
-    "lastAlert": "2026-12-21T05:26:33.6189748+00:00"
-  },
-  "AWP | Fever Dream (Field-Tested)": {
-    "lastPrice": 5779.0,
-    "lastAlert": "2026-12-16T11:18:49.1979641+00:00"
-  },
-  "M4A4 | Desolate Space (Field-Tested)": {
-    "lastPrice": 6151.0,
-    "lastAlert": "2026-12-22T11:15:17.862491+00:00"
-  },
-  "_updateOffset": 934632098,
-  "AK-47 | Phantom Disruptor (Field-Tested)": {
-    "lastAlert": "2026-10-14T04:26:10.7861991+00:00",
-    "lastPrice": 3019.0
-  },
-  "AWP | PAW (Field-Tested)": {
-    "lastPrice": 897.0,
-    "lastAlert": "2026-12-12T03:38:36.6202544+00:00"
-  },
-  "Glock-18 | Water Elemental (Field-Tested)": {
-    "lastAlert": "2026-11-10T11:30:44.9168832+00:00",
-    "lastPrice": 9698.0
-  },
-  "Desert Eagle | Mecha Industries (Field-Tested)": {
-    "lastPrice": 2400.0,
-    "lastAlert": "2026-11-25T03:22:24.8176599+00:00"
-  },
-  "USP-S | Guardian (Field-Tested)": {
-    "lastAlert": "2026-12-21T16:31:20.1527566+00:00",
-    "lastPrice": 1176.0
-  },
-  "AK-47 | Point Disarray (Field-Tested)": {
-    "lastAlert": "2026-12-23T06:33:44.3669954+00:00",
-    "lastPrice": 5566.0
-  },
-  "SELL::USP-S | Guardian (Field-Tested)": {
-    "lastPrice": 1686.0,
-    "lastAlert": "2026-09-24T00:03:06.2321977+00:00"
-  },
-  "AWP | Mortis (Field-Tested)": {
-    "lastPrice": 1574.0,
-    "lastAlert": "2026-12-09T08:10:42.4456108+00:00"
-  },
-  "AK-47 | Elite Build (Field-Tested)": {
-    "lastPrice": 422.0,
-    "lastAlert": "2026-12-12T21:31:54.797533+00:00"
-  },
-  "AWP | Worm God (Field-Tested)": {
-    "lastAlert": "2026-12-18T07:29:08.252289+00:00",
-    "lastPrice": 1002.0
-  },
-  "P250 | Asiimov (Field-Tested)": {
-    "lastPrice": 5909.0,
-    "lastAlert": "2026-12-24T16:33:33.5140465+00:00"
-  },
-  "AK-47 | Slate (Field-Tested)": {
-    "lastAlert": "2026-11-21T01:27:57.14375+00:00",
-    "lastPrice": 1987.0
-  },
-  "AK-47 | Emerald Pinstripe (Field-Tested)": {
-    "lastAlert": "2026-12-25T00:59:05.6216676+00:00",
-    "lastPrice": 936.0
-  },
-  "AK-47 | Redline (Field-Tested)": {
-    "lastAlert": "2026-12-23T03:12:19.9296054+00:00",
-    "lastPrice": 13256.0
-  },
-  "Glock-18 | Vogue (Field-Tested)": {
-    "lastPrice": 1738.0,
-    "lastAlert": "2026-12-14T07:21:25.2459198+00:00"
-  },
-  "Five-SeveN | Monkey Business (Field-Tested)": {
-    "lastAlert": "2026-12-23T17:35:52.2052501+00:00",
-    "lastPrice": 5782.0
-  },
-  "_lastDigestDate": "2026-12-24",
-  "M4A4 | Griffin (Field-Tested)": {
-    "lastPrice": 1285.0,
-    "lastAlert": "2026-12-21T01:43:03.3319853+00:00"
-  },
-  "AWP | Atheris (Field-Tested)": {
-    "lastPrice": 1942.0,
-    "lastAlert": "2026-12-24T17:56:44.2454544+00:00"
-  },
-  "M4A1-S | Nightmare (Field-Tested)": {
-    "lastPrice": 4287.0,
-    "lastAlert": "2026-12-24T05:25:21.219777+00:00"
-  },
-  "USP-S | Cyrex (Field-Tested)": {
-    "lastPrice": 1342.0,
-    "lastAlert": "2026-12-09T02:23:48.873788+00:00"
-  },
-  "_lastGoodPass": "2026-12-25T03:02:11.6593928+00:00",
-  "AK-47 | Blue Laminate (Field-Tested)": {
-    "lastPrice": 6622.0,
-    "lastAlert": "2026-12-23T05:18:31.7982312+00:00"
-  },
-  "USP-S | Cortex (Field-Tested)": {
-    "lastAlert": "2026-12-22T06:58:26.4591625+00:00",
-    "lastPrice": 1843.0
-  },
-  "M4A1-S | Basilisk (Field-Tested)": {
-    "lastAlert": "2026-12-20T10:29:02.6884488+00:00",
-    "lastPrice": 3502.0
-  },
-  "AWP | Phobos (Field-Tested)": {
-    "lastAlert": "2026-12-23T03:14:17.9771576+00:00",
-    "lastPrice": 981.0
-  },
-  "M4A1-S | Decimator (Field-Tested)": {
-    "lastPrice": 5671.0,
-    "lastAlert": "2026-12-15T08:18:23.1889064+00:00"
-  }
+    "2026-12-25T00:59:05.6242331+00:00",
+    "2026-12-25T03:13:41.3137535+00:00"
+  ]
 }
